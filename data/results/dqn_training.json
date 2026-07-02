@@ -1,0 +1,620 @@
+[
+  {
+    "episode": 0,
+    "epsilon": 1.0,
+    "train_cost_per_hour": 599.1322119864086
+  },
+  {
+    "episode": 1,
+    "epsilon": 0.988,
+    "train_cost_per_hour": 464.7084032297888
+  },
+  {
+    "episode": 2,
+    "epsilon": 0.976,
+    "train_cost_per_hour": 1600.852819122197
+  },
+  {
+    "episode": 3,
+    "epsilon": 0.964,
+    "train_cost_per_hour": 1961.4591629522092
+  },
+  {
+    "episode": 4,
+    "epsilon": 0.952,
+    "train_cost_per_hour": 960.8367302331538
+  },
+  {
+    "episode": 5,
+    "epsilon": 0.94,
+    "train_cost_per_hour": 679.2624621881159
+  },
+  {
+    "episode": 6,
+    "epsilon": 0.929,
+    "train_cost_per_hour": 286.61041064823974
+  },
+  {
+    "episode": 7,
+    "epsilon": 0.917,
+    "train_cost_per_hour": 1316.502714265213
+  },
+  {
+    "episode": 8,
+    "epsilon": 0.905,
+    "train_cost_per_hour": 388.11743235662607
+  },
+  {
+    "episode": 9,
+    "epsilon": 0.893,
+    "train_cost_per_hour": 1173.840769635395,
+    "eval_cost_per_hour": 1355.481950812312,
+    "checkpoint": true
+  },
+  {
+    "episode": 10,
+    "epsilon": 0.881,
+    "train_cost_per_hour": 1029.2460325183026
+  },
+  {
+    "episode": 11,
+    "epsilon": 0.869,
+    "train_cost_per_hour": 705.4731271581871
+  },
+  {
+    "episode": 12,
+    "epsilon": 0.857,
+    "train_cost_per_hour": 1556.9516145353587
+  },
+  {
+    "episode": 13,
+    "epsilon": 0.845,
+    "train_cost_per_hour": 1044.2818987862208
+  },
+  {
+    "episode": 14,
+    "epsilon": 0.833,
+    "train_cost_per_hour": 913.1681145201242
+  },
+  {
+    "episode": 15,
+    "epsilon": 0.821,
+    "train_cost_per_hour": 1402.5598217358906
+  },
+  {
+    "episode": 16,
+    "epsilon": 0.81,
+    "train_cost_per_hour": 506.22719638475223
+  },
+  {
+    "episode": 17,
+    "epsilon": 0.798,
+    "train_cost_per_hour": 848.3125554020171
+  },
+  {
+    "episode": 18,
+    "epsilon": 0.786,
+    "train_cost_per_hour": 1093.1658948181546
+  },
+  {
+    "episode": 19,
+    "epsilon": 0.774,
+    "train_cost_per_hour": 921.8758871516557,
+    "eval_cost_per_hour": 1071.3710189439378,
+    "checkpoint": true
+  },
+  {
+    "episode": 20,
+    "epsilon": 0.762,
+    "train_cost_per_hour": 435.49295223415584
+  },
+  {
+    "episode": 21,
+    "epsilon": 0.75,
+    "train_cost_per_hour": 328.9619990927443
+  },
+  {
+    "episode": 22,
+    "epsilon": 0.738,
+    "train_cost_per_hour": 513.391836506549
+  },
+  {
+    "episode": 23,
+    "epsilon": 0.726,
+    "train_cost_per_hour": 876.543269361296
+  },
+  {
+    "episode": 24,
+    "epsilon": 0.714,
+    "train_cost_per_hour": 350.3959186811517
+  },
+  {
+    "episode": 25,
+    "epsilon": 0.702,
+    "train_cost_per_hour": 450.1070896187119
+  },
+  {
+    "episode": 26,
+    "epsilon": 0.69,
+    "train_cost_per_hour": 588.5794534138817
+  },
+  {
+    "episode": 27,
+    "epsilon": 0.679,
+    "train_cost_per_hour": 521.3112163549407
+  },
+  {
+    "episode": 28,
+    "epsilon": 0.667,
+    "train_cost_per_hour": 1055.2021629130893
+  },
+  {
+    "episode": 29,
+    "epsilon": 0.655,
+    "train_cost_per_hour": 873.0059897725494,
+    "eval_cost_per_hour": 1033.0399612951244,
+    "checkpoint": true
+  },
+  {
+    "episode": 30,
+    "epsilon": 0.643,
+    "train_cost_per_hour": 910.9115778011233
+  },
+  {
+    "episode": 31,
+    "epsilon": 0.631,
+    "train_cost_per_hour": 895.4040546406608
+  },
+  {
+    "episode": 32,
+    "epsilon": 0.619,
+    "train_cost_per_hour": 821.9317758604357
+  },
+  {
+    "episode": 33,
+    "epsilon": 0.607,
+    "train_cost_per_hour": 633.9558815401072
+  },
+  {
+    "episode": 34,
+    "epsilon": 0.595,
+    "train_cost_per_hour": 967.20217495659
+  },
+  {
+    "episode": 35,
+    "epsilon": 0.583,
+    "train_cost_per_hour": 1036.8791345450927
+  },
+  {
+    "episode": 36,
+    "epsilon": 0.571,
+    "train_cost_per_hour": 1186.835800264027
+  },
+  {
+    "episode": 37,
+    "epsilon": 0.56,
+    "train_cost_per_hour": 961.9020501324155
+  },
+  {
+    "episode": 38,
+    "epsilon": 0.548,
+    "train_cost_per_hour": 843.1214449903395
+  },
+  {
+    "episode": 39,
+    "epsilon": 0.536,
+    "train_cost_per_hour": 300.9464390077882,
+    "eval_cost_per_hour": 902.023421084136,
+    "checkpoint": true
+  },
+  {
+    "episode": 40,
+    "epsilon": 0.524,
+    "train_cost_per_hour": 1146.8293140542671
+  },
+  {
+    "episode": 41,
+    "epsilon": 0.512,
+    "train_cost_per_hour": 734.4871360346741
+  },
+  {
+    "episode": 42,
+    "epsilon": 0.5,
+    "train_cost_per_hour": 1206.8552395463412
+  },
+  {
+    "episode": 43,
+    "epsilon": 0.488,
+    "train_cost_per_hour": 283.9327038569666
+  },
+  {
+    "episode": 44,
+    "epsilon": 0.476,
+    "train_cost_per_hour": 1144.127899832868
+  },
+  {
+    "episode": 45,
+    "epsilon": 0.464,
+    "train_cost_per_hour": 993.786495671625
+  },
+  {
+    "episode": 46,
+    "epsilon": 0.452,
+    "train_cost_per_hour": 539.1751992132904
+  },
+  {
+    "episode": 47,
+    "epsilon": 0.44,
+    "train_cost_per_hour": 869.2427789361869
+  },
+  {
+    "episode": 48,
+    "epsilon": 0.429,
+    "train_cost_per_hour": 992.0626509321253
+  },
+  {
+    "episode": 49,
+    "epsilon": 0.417,
+    "train_cost_per_hour": 995.579377468282,
+    "eval_cost_per_hour": 885.2448346902883,
+    "checkpoint": true
+  },
+  {
+    "episode": 50,
+    "epsilon": 0.405,
+    "train_cost_per_hour": 597.3611160351115
+  },
+  {
+    "episode": 51,
+    "epsilon": 0.393,
+    "train_cost_per_hour": 1260.5709533116094
+  },
+  {
+    "episode": 52,
+    "epsilon": 0.381,
+    "train_cost_per_hour": 409.91970889784665
+  },
+  {
+    "episode": 53,
+    "epsilon": 0.369,
+    "train_cost_per_hour": 591.3528306075284
+  },
+  {
+    "episode": 54,
+    "epsilon": 0.357,
+    "train_cost_per_hour": 746.8461624850997
+  },
+  {
+    "episode": 55,
+    "epsilon": 0.345,
+    "train_cost_per_hour": 410.12505950250085
+  },
+  {
+    "episode": 56,
+    "epsilon": 0.333,
+    "train_cost_per_hour": 637.1412917954325
+  },
+  {
+    "episode": 57,
+    "epsilon": 0.321,
+    "train_cost_per_hour": 567.029731347097
+  },
+  {
+    "episode": 58,
+    "epsilon": 0.31,
+    "train_cost_per_hour": 553.4150896027039
+  },
+  {
+    "episode": 59,
+    "epsilon": 0.298,
+    "train_cost_per_hour": 494.8414541534873,
+    "eval_cost_per_hour": 958.2451163989507
+  },
+  {
+    "episode": 60,
+    "epsilon": 0.286,
+    "train_cost_per_hour": 1152.3430698373556
+  },
+  {
+    "episode": 61,
+    "epsilon": 0.274,
+    "train_cost_per_hour": 1015.775401361572
+  },
+  {
+    "episode": 62,
+    "epsilon": 0.262,
+    "train_cost_per_hour": 1090.1194225231009
+  },
+  {
+    "episode": 63,
+    "epsilon": 0.25,
+    "train_cost_per_hour": 1090.9118737473484
+  },
+  {
+    "episode": 64,
+    "epsilon": 0.238,
+    "train_cost_per_hour": 431.09547014934935
+  },
+  {
+    "episode": 65,
+    "epsilon": 0.226,
+    "train_cost_per_hour": 914.2840214588737
+  },
+  {
+    "episode": 66,
+    "epsilon": 0.214,
+    "train_cost_per_hour": 560.331980391369
+  },
+  {
+    "episode": 67,
+    "epsilon": 0.202,
+    "train_cost_per_hour": 438.4272995372813
+  },
+  {
+    "episode": 68,
+    "epsilon": 0.19,
+    "train_cost_per_hour": 396.26534231485516
+  },
+  {
+    "episode": 69,
+    "epsilon": 0.179,
+    "train_cost_per_hour": 483.32393152447236,
+    "eval_cost_per_hour": 1016.8126578069081
+  },
+  {
+    "episode": 70,
+    "epsilon": 0.167,
+    "train_cost_per_hour": 224.80115300741338
+  },
+  {
+    "episode": 71,
+    "epsilon": 0.155,
+    "train_cost_per_hour": 990.7537967630583
+  },
+  {
+    "episode": 72,
+    "epsilon": 0.143,
+    "train_cost_per_hour": 1400.1062683196283
+  },
+  {
+    "episode": 73,
+    "epsilon": 0.131,
+    "train_cost_per_hour": 1066.7474176854794
+  },
+  {
+    "episode": 74,
+    "epsilon": 0.119,
+    "train_cost_per_hour": 740.8415742290937
+  },
+  {
+    "episode": 75,
+    "epsilon": 0.107,
+    "train_cost_per_hour": 430.0305301539674
+  },
+  {
+    "episode": 76,
+    "epsilon": 0.095,
+    "train_cost_per_hour": 391.40708549502057
+  },
+  {
+    "episode": 77,
+    "epsilon": 0.083,
+    "train_cost_per_hour": 689.2197609743718
+  },
+  {
+    "episode": 78,
+    "epsilon": 0.071,
+    "train_cost_per_hour": 522.4941626064849
+  },
+  {
+    "episode": 79,
+    "epsilon": 0.06,
+    "train_cost_per_hour": 436.75192798460745,
+    "eval_cost_per_hour": 955.627208718934
+  },
+  {
+    "episode": 80,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 653.3432306062073
+  },
+  {
+    "episode": 81,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 221.31531604330817
+  },
+  {
+    "episode": 82,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 438.2404382067116
+  },
+  {
+    "episode": 83,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 882.4960568654675
+  },
+  {
+    "episode": 84,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 716.9731067546128
+  },
+  {
+    "episode": 85,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1027.2753431401886
+  },
+  {
+    "episode": 86,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 530.7032754393523
+  },
+  {
+    "episode": 87,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 431.74237944810557
+  },
+  {
+    "episode": 88,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 411.9517713074705
+  },
+  {
+    "episode": 89,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 465.0661573332553,
+    "eval_cost_per_hour": 1209.4418776223317
+  },
+  {
+    "episode": 90,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 232.06565038481253
+  },
+  {
+    "episode": 91,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1188.544800158462
+  },
+  {
+    "episode": 92,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 374.3875364842168
+  },
+  {
+    "episode": 93,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1393.1007349572947
+  },
+  {
+    "episode": 94,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 488.91482560669715
+  },
+  {
+    "episode": 95,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1426.1383398141343
+  },
+  {
+    "episode": 96,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 703.9949135066155
+  },
+  {
+    "episode": 97,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 836.9347982863176
+  },
+  {
+    "episode": 98,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 727.7095936868525
+  },
+  {
+    "episode": 99,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 913.8494138805635,
+    "eval_cost_per_hour": 905.444709806677
+  },
+  {
+    "episode": 100,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 697.5953830068354
+  },
+  {
+    "episode": 101,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1026.0213431530353
+  },
+  {
+    "episode": 102,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1169.206102742506
+  },
+  {
+    "episode": 103,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 323.91834062484287
+  },
+  {
+    "episode": 104,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 287.6075383032753
+  },
+  {
+    "episode": 105,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1574.605437068652
+  },
+  {
+    "episode": 106,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 873.9314933440721
+  },
+  {
+    "episode": 107,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 448.1829434753496
+  },
+  {
+    "episode": 108,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1071.399929993473
+  },
+  {
+    "episode": 109,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1082.2824417134216,
+    "eval_cost_per_hour": 754.092276802511,
+    "checkpoint": true
+  },
+  {
+    "episode": 110,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 707.8373944231614
+  },
+  {
+    "episode": 111,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 695.5257931753741
+  },
+  {
+    "episode": 112,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 664.8995423205761
+  },
+  {
+    "episode": 113,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 879.064949766194
+  },
+  {
+    "episode": 114,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 536.5825700007694
+  },
+  {
+    "episode": 115,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 956.9793891249134
+  },
+  {
+    "episode": 116,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 1188.0832295322982
+  },
+  {
+    "episode": 117,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 638.4981043680833
+  },
+  {
+    "episode": 118,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 768.1079649075002
+  },
+  {
+    "episode": 119,
+    "epsilon": 0.05,
+    "train_cost_per_hour": 337.1638320833197,
+    "eval_cost_per_hour": 1217.2823357206164
+  }
+]

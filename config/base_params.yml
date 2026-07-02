@@ -1,0 +1,49 @@
+# ============================================================================
+# Base parameters of the flexible job shop digital twin.
+# ALL VALUES ARE SYNTHETIC, chosen in ranges typical of the FJSP / joint
+# production-maintenance literature. They do NOT describe any real factory.
+# Times in minutes.
+# ============================================================================
+
+design_seed: 42            # fixes the static world (setup matrix, machine speeds)
+
+# ---- shop layout ----
+machines_per_wc: [3, 3, 3] # 3 work centers x 3 parallel (non-identical) machines
+machine_speed_range: [0.85, 1.20]   # per-machine processing-time factor
+n_setup_families: 4
+setup_time_mean: 8.0       # mean sequence-dependent setup (matrix in [0.6,1.4]x)
+n_technicians: 1           # shared maintenance crew -> PM competes with repairs
+
+# ---- job / demand process ----
+mean_interarrival: 15.0    # Poisson arrivals (~85-90% shop load incl. setups under FIFO)
+ops_per_job_min: 3
+ops_per_job_max: 5
+alt_machines_min: 2        # routing flexibility: eligible machines per operation
+alt_machines_max: 3
+op_time_mean: 20.0         # lognormal base operation time
+due_date_tightness: [1.8, 3.2]   # due = arrival + U(a,b) * total mean work
+job_weights: [1, 1, 1, 2, 5]     # some orders are 'rush' orders
+
+# ---- machine degradation / maintenance ----
+machine:
+  wear_rate: 0.15          # wear units per processing minute
+  base_fail_rate: 0.0008   # failures/min at wear = 0  (MTTF ~ 1250 min)
+  fail_wear_coeff: 0.04    # hazard multiplier growth: rate = base*(1 + c*wear)
+  repair_time_mean: 60.0   # corrective repair (lognormal)
+  repair_time_cv: 0.5
+  pm_time_mean: 15.0       # preventive maintenance is ~4x faster than repair
+  pm_time_cv: 0.3
+  wear_norm: 100.0         # normalization constant for state features
+
+# ---- cost model (single scalar objective for GA fitness and DQN reward) ----
+costs:
+  holding_per_job_min: 0.05      # WIP holding cost per job-minute
+  tardiness_per_wmin: 0.50       # per weighted tardy minute at completion
+  corrective_repair: 300.0       # fixed cost per failure event
+  preventive_maintenance: 50.0   # fixed cost per PM event
+
+# ---- run control ----
+horizon: 8000.0            # simulated minutes per replication (~5.5 days)
+warmup: 1000.0             # statistics collected only after warmup
+n_replications: 10         # default replications per policy evaluation
+base_seed: 1000            # replication r uses seed = base_seed + r  (CRN)

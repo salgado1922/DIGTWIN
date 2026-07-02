@@ -1,0 +1,53 @@
+# Experiment definitions consumed by src/experiments/runner.py.
+# Policy spec types:
+#   {type: rule, rule: FIFO|SPT|EDD|CR|SETUP, maintenance: RTF|CBM, theta: <num>}
+#   {type: composite, genome_file: data/results/ga_best.json}
+#   {type: dqn, model_file: data/trained_models/dqn.pt}
+experiments:
+
+  # E1 - Tier-0 baselines: dispatching rules x maintenance policies (base scenario)
+  baselines:
+    scenario: base
+    n_replications: 10
+    policies:
+      - {type: rule, rule: FIFO, maintenance: RTF}
+      - {type: rule, rule: SPT,  maintenance: RTF}
+      - {type: rule, rule: EDD,  maintenance: RTF}
+      - {type: rule, rule: CR,   maintenance: RTF}
+      - {type: rule, rule: SETUP, maintenance: RTF}
+      - {type: rule, rule: SPT,  maintenance: CBM, theta: 60}
+      - {type: rule, rule: SETUP, maintenance: CBM, theta: 60}
+
+  # E2 - the three-tier comparison (headline result)
+  three_tier:
+    scenario: base
+    n_replications: 10
+    policies:
+      - {type: rule, rule: FIFO, maintenance: RTF}            # naive baseline
+      - {type: rule, rule: SETUP, maintenance: CBM, theta: 60} # best static combo
+      - {type: composite, genome_file: data/results/ga_best.json}
+      - {type: dqn, model_file: data/trained_models/dqn.pt}
+
+  # E3 - robustness: do tuned policies survive off-design conditions?
+  stress_high_load:
+    scenario: high_load
+    n_replications: 10
+    policies: &tiers
+      - {type: rule, rule: SETUP, maintenance: CBM, theta: 60}
+      - {type: composite, genome_file: data/results/ga_best.json}
+      - {type: dqn, model_file: data/trained_models/dqn.pt}
+
+  stress_unreliable:
+    scenario: unreliable_machines
+    n_replications: 10
+    policies: *tiers
+
+  stress_tight_dd:
+    scenario: tight_due_dates
+    n_replications: 10
+    policies: *tiers
+
+  stress_low_load:
+    scenario: low_load
+    n_replications: 10
+    policies: *tiers

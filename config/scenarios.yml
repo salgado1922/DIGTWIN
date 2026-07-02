@@ -1,0 +1,18 @@
+# Scenarios = named overrides on top of base_params.yml (deep-merged).
+# Used for stress tests: does a policy tuned on the base scenario stay robust?
+scenarios:
+  base: {}
+
+  high_load:                 # ~13% more arrivals -> shop near saturation
+    mean_interarrival: 13.0
+
+  low_load:                  # relaxed shop
+    mean_interarrival: 17.5
+
+  unreliable_machines:       # doubled base hazard, slower repairs
+    machine:
+      base_fail_rate: 0.0016
+      repair_time_mean: 75.0
+
+  tight_due_dates:           # customers demand faster delivery
+    due_date_tightness: [1.3, 2.2]
